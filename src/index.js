@@ -97,6 +97,7 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use(cors({
   origin: process.env.FRONTEND_URL || 'https://tickenten-1.onrender.com',
+    'https://tickenten-test.onrender.com'
   credentials: true
 }));
 
